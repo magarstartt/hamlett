@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Neon Survival</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell" aria-label="Neon Survival game">
+    <canvas id="gameCanvas" aria-label="2D shooting survival game"></canvas>
+
+    <section class="hud" aria-live="polite">
+      <div class="hud-card">
+        <span class="hud-label">Score</span>
+        <strong id="scoreText">0</strong>
+      </div>
+      <div class="hud-card">
+        <span class="hud-label">Time</span>
+        <strong id="timerText">00:00</strong>
+      </div>
+      <div class="hud-card health-card">
+        <span class="hud-label">Health</span>
+        <div class="health-track" aria-hidden="true">
+          <span id="healthFill"></span>
+        </div>
+        <strong id="healthText">100</strong>
+      </div>
+    </section>
+
+    <section id="menuScreen" class="screen active">
+      <div class="screen-panel">
+        <p class="eyebrow">Arcade Survival</p>
+        <h1>Neon Survival</h1>
+        <button id="startButton" class="primary-button" type="button">Start Game</button>
+      </div>
+    </section>
+
+    <section id="gameOverScreen" class="screen">
+      <div class="screen-panel">
+        <p class="eyebrow">Game Over</p>
+        <h2 id="finalScoreText">Score 0</h2>
+        <p id="finalTimeText">Survived 00:00</p>
+        <button id="restartButton" class="primary-button" type="button">Restart</button>
+      </div>
+    </section>
+
+    <div class="mobile-controls" aria-hidden="false">
+      <div id="joystick" class="joystick" role="application" aria-label="Movement joystick">
+        <span id="joystickKnob" class="joystick-knob"></span>
+      </div>
+      <button id="shootButton" class="shoot-button" type="button" aria-label="Shoot">Fire</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
